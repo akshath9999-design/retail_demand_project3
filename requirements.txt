@@ -1,0 +1,11 @@
+notebook
+jupyterlab
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn>=1.3
+joblib
+kagglehub
+fastapi
+uvicorn[standard]
